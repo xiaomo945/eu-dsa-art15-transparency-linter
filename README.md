@@ -1,5 +1,9 @@
 # EU DSA Art. 15 Transparency Report Linter (2024/2835)
 
+![EU DSA Art. 15 Transparency Report Linter (2024/2835)](docs/eu-dsa-art15-linter-readme-1200x627.png)
+
+> **Install in VS Code (1-click):** [EU DSA Art. 15 Transparency Report Linter (2024/2835) on VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=flyinghippo.eu-dsa-art15-transparency-linter) (`ext install flyinghippo.eu-dsa-art15-transparency-linter`)
+
 Locally validate EU Digital Services Act (**DSA**) Article 15 transparency report JSON packages against **Commission Implementing Regulation (EU) 2024/2835** Annex I requirements ahead of the annual **February 28** publication deadline (covering Jan 1 to Dec 31).
 
 ## Local Checks ($0, Zero Upload)
@@ -13,7 +17,7 @@ Locally validate EU Digital Services Act (**DSA**) Article 15 transparency repor
 > Disclaimer: Technical JSON preflight only; not legal advice or EU regulatory certification. Check micro/small enterprise exemptions under the DSA separately.
 
 ## Companion Web Tool & Optional Hosted Compliance Suite
-- Interactive Web Builder: [EU DSA Art. 15 Transparency Report Builder](https://tryouraitools.com/tools/eu-dsa-article-15-2024-2835-transparency-report-builder/?utm_source=openvsx&utm_medium=readme&utm_campaign=eu_dsa_art15_2027)
+- Interactive Web Builder: [EU DSA Art. 15 Transparency Report Builder](https://tryouraitools.com/tools/eu-dsa-article-15-2024-2835-transparency-report-builder/?utm_source=github&utm_medium=readme&utm_campaign=eu_dsa_art15_2027)
 - Optional Hosted MCP API Passes (Creem instant PDF/VAT receipt, zero auto-renew, shared across 5 compliance gateways):
   - **30-Day Solo Pass ($9 one-time)**: `https://www.creem.io/product/prod_34dKCEf27Tx4xWTisGufUx`
   - **90-Day Team Pass ($49 one-time, up to 5 devs, 15,000 calls)**: `https://www.creem.io/product/prod_1CENIyBiLdpYRZkObnGTce`
