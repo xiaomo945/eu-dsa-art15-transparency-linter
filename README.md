@@ -15,7 +15,7 @@ Locally validate EU Digital Services Act (**DSA**) Article 15 transparency repor
 > Disclaimer: Technical JSON preflight only; not legal advice or EU regulatory certification. Check micro/small enterprise exemptions under the DSA separately.
 
 ## Companion Web Tool & Optional Hosted Compliance Suite
-- Interactive Web Builder: [EU DSA Art. 15 Transparency Report Builder](https://tryouraitools.com/tools/eu-dsa-article-15-2024-2835-transparency-report-builder/?utm_source=openvsx&utm_medium=readme&utm_campaign=eu_dsa_art15_2027)
+- Interactive Web Builder: [EU DSA Art. 15 Transparency Report Builder](https://tryouraitools.com/tools/eu-dsa-article-15-2024-2835-transparency-report-builder/?utm_source=github&utm_medium=readme&utm_campaign=eu_dsa_art15_2027)
 - Optional Hosted MCP API Passes (Creem instant PDF/VAT receipt, zero auto-renew, shared across 5 compliance gateways):
   - **30-Day Solo Pass ($9 one-time)**: `https://www.creem.io/product/prod_34dKCEf27Tx4xWTisGufUx`
   - **90-Day Team Pass ($49 one-time, up to 5 devs, 15,000 calls)**: `https://www.creem.io/product/prod_1CENIyBiLdpYRZkObnGTce`
