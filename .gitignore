@@ -1,0 +1,3 @@
+node_modules/
+*.vsix
+.dsa-art15-audit/
