@@ -1,5 +1,7 @@
 # EU DSA Art. 15 Transparency Report Linter (2024/2835)
 
+![EU DSA Art. 15 Transparency Report Linter (2024/2835)](media/banner.png)
+
 Locally validate EU Digital Services Act (**DSA**) Article 15 transparency report JSON packages against **Commission Implementing Regulation (EU) 2024/2835** Annex I requirements ahead of the annual **February 28** publication deadline (covering Jan 1 to Dec 31).
 
 ## Local Checks ($0, Zero Upload)

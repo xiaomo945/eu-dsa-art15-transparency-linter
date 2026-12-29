@@ -2,7 +2,7 @@
   "name": "eu-dsa-art15-transparency-linter",
   "displayName": "EU DSA Art. 15 Transparency Report Linter (2024/2835)",
   "description": "Free local linter for EU Digital Services Act Article 15 transparency report JSON packages aligned to Implementing Regulation (EU) 2024/2835 (annual Feb 28 deadline).",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publisher": "flyinghippo",
   "license": "MIT",
   "repository": {
