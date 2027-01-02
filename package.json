@@ -2,18 +2,31 @@
   "name": "eu-dsa-art15-transparency-linter",
   "displayName": "EU DSA Art. 15 Transparency Report Linter (2024/2835)",
   "description": "Free local linter for EU Digital Services Act Article 15 transparency report JSON packages aligned to Implementing Regulation (EU) 2024/2835 (annual Feb 28 deadline).",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "publisher": "flyinghippo",
   "license": "MIT",
   "repository": {
     "type": "git",
     "url": "https://github.com/xiaomo945/eu-dsa-art15-transparency-linter.git"
   },
-  "homepage": "https://tryouraitools.com/tools/eu-dsa-article-15-2024-2835-transparency-report-builder/?utm_source=openvsx&utm_medium=ext&utm_campaign=eu_dsa_art15_2027",
+  "homepage": "https://tryouraitools.com/tools/eu-dsa-article-15-2024-2835-transparency-report-builder/?utm_source=vscode_mkt&utm_medium=ext&utm_campaign=eu_dsa_art15_2027",
   "icon": "media/icon.png",
-  "engines": { "vscode": "^1.85.0" },
-  "categories": ["Linters", "Other"],
-  "keywords": ["eu dsa", "article 15", "2024/2835", "transparency report", "content moderation", "trusted flaggers", "digital services act"],
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Linters",
+    "Other"
+  ],
+  "keywords": [
+    "eu dsa",
+    "article 15",
+    "2024/2835",
+    "transparency report",
+    "content moderation",
+    "trusted flaggers",
+    "digital services act"
+  ],
   "activationEvents": [
     "onCommand:euDsaArt15.scanWorkspace",
     "onCommand:euDsaArt15.exportSarif",
@@ -32,17 +45,43 @@
   },
   "contributes": {
     "viewsContainers": {
-      "activitybar": [{ "id": "eu-dsa-art15-transparency-linter", "title": "EU DSA Art. 15 Linter", "icon": "media/sidebar-icon.svg" }]
+      "activitybar": [
+        {
+          "id": "eu-dsa-art15-transparency-linter",
+          "title": "EU DSA Art. 15 Linter",
+          "icon": "media/sidebar-icon.svg"
+        }
+      ]
     },
     "views": {
-      "eu-dsa-art15-transparency-linter": [{ "id": "euDsaArt15View", "name": "DSA 2024/2835 Checks" }]
+      "eu-dsa-art15-transparency-linter": [
+        {
+          "id": "euDsaArt15View",
+          "name": "DSA 2024/2835 Checks"
+        }
+      ]
     },
     "commands": [
-      { "command": "euDsaArt15.scanWorkspace", "title": "EU DSA Art. 15: Scan Transparency Reports Locally" },
-      { "command": "euDsaArt15.exportSarif", "title": "EU DSA Art. 15: Export SARIF 2.1.0 Report" },
-      { "command": "euDsaArt15.openWebTool", "title": "EU DSA Art. 15: Open Web Report Builder" },
-      { "command": "euDsaArt15.openUpgrade", "title": "EU DSA Art. 15: Unlock $9 30d Solo or $49 90d Team Pass" },
-      { "command": "euDsaArt15.copyExpenseNote", "title": "EU DSA Art. 15: Copy Manager Expense Note (PDF/VAT Receipt)" }
+      {
+        "command": "euDsaArt15.scanWorkspace",
+        "title": "EU DSA Art. 15: Scan Transparency Reports Locally"
+      },
+      {
+        "command": "euDsaArt15.exportSarif",
+        "title": "EU DSA Art. 15: Export SARIF 2.1.0 Report"
+      },
+      {
+        "command": "euDsaArt15.openWebTool",
+        "title": "EU DSA Art. 15: Open Web Report Builder"
+      },
+      {
+        "command": "euDsaArt15.openUpgrade",
+        "title": "EU DSA Art. 15: Unlock $9 30d Solo or $49 90d Team Pass"
+      },
+      {
+        "command": "euDsaArt15.copyExpenseNote",
+        "title": "EU DSA Art. 15: Copy Manager Expense Note (PDF/VAT Receipt)"
+      }
     ]
   }
 }

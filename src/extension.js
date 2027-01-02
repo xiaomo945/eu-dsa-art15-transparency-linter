@@ -8,7 +8,7 @@ const rules = require('./dsaArt15Rules');
 const SOLO_PASS_9_URL = 'https://www.creem.io/product/prod_34dKCEf27Tx4xWTisGufUx';
 const TEAM_PASS_49_URL = 'https://www.creem.io/product/prod_1CENIyBiLdpYRZkObnGTce';
 const CLAIM_URL = 'https://einvoice-api.tryouraitools.com/claim';
-const WEB_TOOL_URL = 'https://tryouraitools.com/tools/eu-dsa-article-15-2024-2835-transparency-report-builder/?utm_source=vscode&utm_medium=ext&utm_campaign=eu_dsa_art15_2027';
+const WEB_TOOL_URL = 'https://tryouraitools.com/tools/eu-dsa-article-15-2024-2835-transparency-report-builder/?utm_source=vscode_mkt&utm_medium=ext&utm_campaign=eu_dsa_art15_2027';
 
 const EXPENSE_NOTE = [
   'Quick EU compliance request: I am using EU DSA Art. 15 Transparency Report Linter locally to check our machine-readable 2024/2835 Annex I report packages ahead of the annual Feb 28 deadline.',
@@ -21,6 +21,7 @@ const EXPENSE_NOTE = [
 let lastFindings = [];
 let diagnostics = null;
 let treeProvider = null;
+let promptedUpgrade = false;
 
 function isCandidateFile(filePath) {
   const base = path.basename(filePath).toLowerCase();
@@ -63,7 +64,7 @@ function activate(context) {
   context.subscriptions.push(
     diagnostics,
     vscode.window.registerTreeDataProvider('euDsaArt15View', treeProvider),
-    vscode.commands.registerCommand('euDsaArt15.scanWorkspace', () => {
+    vscode.commands.registerCommand('euDsaArt15.scanWorkspace', async () => {
       diagnostics.clear();
       const ws = vscode.workspace.workspaceFolders && vscode.workspace.workspaceFolders[0];
       let files = ws ? collectFiles(ws.uri.fsPath) : [];
@@ -85,7 +86,16 @@ function activate(context) {
         }
       }
       treeProvider.refresh();
-      vscode.window.showInformationMessage(`EU DSA Art. 15 Linter: scanned ${files.length} file(s), ${lastFindings.length} finding(s). Technical preflight only; not legal advice.`);
+      const msg = `EU DSA Art. 15 Linter: scanned ${files.length} file(s), ${lastFindings.length} finding(s). Technical preflight only; not legal advice.`;
+      if (lastFindings.length > 0 && !promptedUpgrade) {
+        promptedUpgrade = true;
+        const pick = await vscode.window.showInformationMessage(msg, 'Browser Free Score', 'Get $9 Solo (30d)', 'Get $49 Team (90d)');
+        if (pick === 'Browser Free Score') vscode.env.openExternal(vscode.Uri.parse(WEB_TOOL_URL));
+        else if (pick === 'Get $9 Solo (30d)') vscode.env.openExternal(vscode.Uri.parse(SOLO_PASS_9_URL));
+        else if (pick === 'Get $49 Team (90d)') vscode.env.openExternal(vscode.Uri.parse(TEAM_PASS_49_URL));
+      } else {
+        vscode.window.showInformationMessage(msg);
+      }
     }),
     vscode.commands.registerCommand('euDsaArt15.exportSarif', () => {
       const ws = vscode.workspace.workspaceFolders && vscode.workspace.workspaceFolders[0];

@@ -1,5 +1,7 @@
 # EU DSA Art. 15 Transparency Report Linter (2024/2835)
 
+> **Free Local Preflight** (files stay on disk) | **[Free Browser Score + Report Builder](https://tryouraitools.com/tools/eu-dsa-article-15-2024-2835-transparency-report-builder/?utm_source=github&utm_medium=readme_top&utm_campaign=eu_dsa_art15_2027)** | **[$9 30d Hosted MCP Solo (1,000 calls)](https://www.creem.io/product/prod_34dKCEf27Tx4xWTisGufUx)** · **[$49 90d Team Pass (5 devs, 15,000 calls)](https://www.creem.io/product/prod_1CENIyBiLdpYRZkObnGTce)** (one-time, zero auto-renew, shared across 5 Track B gateways; excludes `eu-trade-api.tryouraitools.com`) · **[Claim API Key](https://einvoice-api.tryouraitools.com/claim)**
+
 ![EU DSA Art. 15 Transparency Report Linter (2024/2835)](media/banner.png)
 
 **[Install from Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=flyinghippo.eu-dsa-art15-transparency-linter)** · Quick Open: `ext install flyinghippo.eu-dsa-art15-transparency-linter`
@@ -25,9 +27,9 @@ Locally validate EU Digital Services Act (**DSA**) Article 15 transparency repor
 ## Companion Web Tool & Optional Hosted Compliance Suite
 - Interactive Web Builder: [EU DSA Art. 15 Transparency Report Builder](https://tryouraitools.com/tools/eu-dsa-article-15-2024-2835-transparency-report-builder/?utm_source=github&utm_medium=readme&utm_campaign=eu_dsa_art15_2027)
 - Optional Hosted MCP API Passes (Creem instant PDF/VAT receipt, zero auto-renew, shared across 5 compliance gateways):
-  - **30-Day Solo Pass ($9 one-time)**: `https://www.creem.io/product/prod_34dKCEf27Tx4xWTisGufUx`
-  - **90-Day Team Pass ($49 one-time, up to 5 devs, 15,000 calls)**: `https://www.creem.io/product/prod_1CENIyBiLdpYRZkObnGTce`
-  - **Claim Key & mcp.json**: `https://einvoice-api.tryouraitools.com/claim`
+  - **30-Day Solo Pass ($9 one-time, zero auto-renew)**: [Get $9 30d Solo Pass](https://www.creem.io/product/prod_34dKCEf27Tx4xWTisGufUx)
+  - **90-Day Team Pass ($49 one-time, up to 5 devs, 15,000 calls, zero auto-renew)**: [Get $49 90d Team Pass](https://www.creem.io/product/prod_1CENIyBiLdpYRZkObnGTce)
+  - **Claim Key & mcp.json**: [einvoice-api.tryouraitools.com/claim](https://einvoice-api.tryouraitools.com/claim)
 
 ## Feedback & Reviews
 
