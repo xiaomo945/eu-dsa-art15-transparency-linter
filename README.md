@@ -4,6 +4,11 @@
 
 **[Install from Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=flyinghippo.eu-dsa-art15-transparency-linter)** · Quick Open: `ext install flyinghippo.eu-dsa-art15-transparency-linter`
 
+```bash
+code --install-extension flyinghippo.eu-dsa-art15-transparency-linter
+```
+
+
 
 Locally validate EU Digital Services Act (**DSA**) Article 15 transparency report JSON packages against **Commission Implementing Regulation (EU) 2024/2835** Annex I requirements ahead of the annual **February 28** publication deadline (covering Jan 1 to Dec 31).
 
